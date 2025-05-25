@@ -1,11 +1,11 @@
-# **Documentação do Projeto: Jogo 2D em C# com Unity**
+# **Documentação do Projeto: **
 
 ## **1. Visão Geral**
 **Tecnologia Utilizada**: C# + Unity
 
-**Descrição**: Um jogo 2d top-down 
+**Descrição**: Um jogo 2D top-down de ação, envolvendo suspense e tiro
 
-**Objetivo**: 
+**Objetivo**: Criar um jogo funcional utilizando conceitos e paradigmas de Programação Orientada a Objetos, também aplicando conceitos usuais de jogos de plataforma (combate, 
 
 
 ***
