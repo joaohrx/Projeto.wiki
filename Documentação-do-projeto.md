@@ -1,4 +1,4 @@
-# **Documentação do Projeto: **
+# Documentação do Projeto: 
 
 ## **1. Visão Geral**
 **Tecnologia Utilizada**: C# + Unity
