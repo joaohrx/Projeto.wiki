@@ -80,34 +80,34 @@ Monstros com movimento simples.
 Detecção do jogador: monstros perseguem ao ver.
 Colisão entre monstros e jogador (dano).
 
-**Semanas 13-15 — Arma: Lanterna**
+**Semanas 13-16 — Arma: Lanterna**
 Criar a lanterna como arma do jogador.
 Controle de ligar/desligar com tecla.
 Efeito visual básico (campo de luz limitado).
 Interação da lanterna com monstros (afasta ou causa dano).
 Testar uso da lanterna em combate.
 
-**Semanas 16-18 — Detecção de Voz e Ativação de Monstros Ocultos**
+**Semanas 17-20 — Detecção de Voz e Ativação de Monstros Ocultos**
 Implementar sistema simples de detecção de som/comando de voz.
 Criar monstros ocultos em salas escuras.
 Ativar monstros ocultos com o comando de voz.
 Sincronizar ativação com lanterna (monstro aparece ao ser iluminado).
 Testes de detecção e ativação.
 
-**Semanas 19-21 — Sistema de Vida, Vitória e Game Over**
+**Semanas 21-25 — Sistema de Vida, Vitória e Game Over**
 Implementar barra ou contador de vida do jogador.
 Criar condições de derrota (perder toda a vida).
 Criar condição de vitória (encontrar a filha).
 Tela de game over e de vitória.
 Testes de condições e transições.
 
-**Semanas 22-24 — Interface e Efeitos Sonoros**
+**Semanas 26-29 — Interface e Efeitos Sonoros**
 Criar menus: início, retornar após game over.
 Mostrar informações na tela (vida, lanterna, instruções).
 Adicionar sons básicos: passos, monstros, e a voz da filha.
 Trabalhar efeitos visuais e sons para atmosfera.
 
-**Semanas 25-26 — Testes Finais e Documentação**
+**Semanas 30-32 — Testes Finais e Documentação**
 Testes com usuários.
 Correção de bugs e ajustes finais.
 Finalizar documentação detalhada do projeto.
