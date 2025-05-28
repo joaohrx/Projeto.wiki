@@ -59,6 +59,59 @@ ecos/
     └── assets.py    
 ```
 ## **3. Etapas de Entrega**
+### **Semanas 1-4 — Criação do Cenário e Estrutura Inicial**###
+Configuração do ambiente (Python, Pygame).
+Estrutura de pastas e arquivos.
+Criar o mapa básico: 5 áreas conectadas (cenas estáticas).
+Desenhar o cenário simples (paredes, chão, portas).
+Exibir o cenário e testar transições entre áreas.
+
+###**Semanas 5-8 — Jogador: Movimentação e Controle**###
+Implementar personagem principal (sprite básico).
+Movimentação com teclado (WASD ou setas).
+Animação simples (andar/parado).
+Colisão do jogador com paredes e objetos.
+Testes de movimentação dentro do mapa.
+
+###**Semanas 9-12 — Monstros: Movimentação, Spawn e IA básica**###
+Criar monstros visíveis com sprites básicos.
+Implementar spawn em pontos fixos nas salas.
+Monstros com movimento simples.
+Detecção do jogador: monstros perseguem ao ver.
+Colisão entre monstros e jogador (dano).
+
+###**Semanas 13-15 — Arma: Lanterna**###
+Criar a lanterna como arma do jogador.
+Controle de ligar/desligar com tecla.
+Efeito visual básico (campo de luz limitado).
+Interação da lanterna com monstros (afasta ou causa dano).
+Testar uso da lanterna em combate.
+
+###**Semanas 16-18 — Detecção de Voz e Ativação de Monstros Ocultos**###
+Implementar sistema simples de detecção de som/comando de voz.
+Criar monstros ocultos em salas escuras.
+Ativar monstros ocultos com o comando de voz.
+Sincronizar ativação com lanterna (monstro aparece ao ser iluminado).
+Testes de detecção e ativação.
+
+###**Semanas 19-21 — Sistema de Vida, Vitória e Game Over**###
+Implementar barra ou contador de vida do jogador.
+Criar condições de derrota (perder toda a vida).
+Criar condição de vitória (encontrar a filha).
+Tela de game over e de vitória.
+Testes de condições e transições.
+
+###**Semanas 22-24 — Interface e Efeitos Sonoros**###
+Criar menus: início, retornar após game over.
+Mostrar informações na tela (vida, lanterna, instruções).
+Adicionar sons básicos: passos, monstros, e a voz da filha.
+Trabalhar efeitos visuais e sons para atmosfera.
+
+###**Semanas 25-26 — Testes Finais e Documentação**###
+Testes com usuários.
+Correção de bugs e ajustes finais.
+Finalizar documentação detalhada do projeto.
+Preparar entrega e apresentação (README, comentários, resumo).
 
 ## **4. Requisitos Técnicos**
 ### **4.1 Dependências técnicas**
