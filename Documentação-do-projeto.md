@@ -41,7 +41,8 @@ Sistema de comando de voz com ativação específica.
 
 
 2.2 Arquitetura do Código
-``` ecos/
+``` 
+ecos/
 ├── main.py             
 ├── jogo.py             
 ├── jogador.py           
