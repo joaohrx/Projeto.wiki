@@ -58,7 +58,7 @@ ecos/
     ├── config.py        
     └── assets.py    
 ```
-## **3. Etapas de Entrega**
+## **3. Etapas de Entrega** ##
 ### **Semanas 1-4 — Criação do Cenário e Estrutura Inicial**###
 Configuração do ambiente (Python, Pygame).
 Estrutura de pastas e arquivos.
