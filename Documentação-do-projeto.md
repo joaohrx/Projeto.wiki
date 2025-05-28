@@ -17,3 +17,9 @@
 ## **3. Etapas de Entrega**
 
 ## **4. Requisitos Técnicos**
+**4.1 Dependências técnicas**
+```python
+pygame==2.6.1 # Renderização e lógica do jogo
+
+```
+
