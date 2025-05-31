@@ -3,9 +3,9 @@
 ## **1. Visão Geral**
 **Tecnologia Utilizada**: Python + Pygame
 
-**Descrição**: Um jogo 2D top-down de ação, envolvendo suspense e tiro
+**Descrição**: Um jogo 2D top-down de ação envolvendo suspense e tiro, utilizando a biblioteca Pygame.
 
-**Objetivo**: Criar um jogo funcional utilizando conceitos e paradigmas de Programação Orientada a Objetos, também aplicando conceitos usuais de jogos de plataforma (combate, progressão de n
+**Objetivo**: Criar um jogo funcional utilizando conceitos e paradigmas de Programação Orientada a Objetos, também aplicando funcionalidades comuns a jogos de ação e suspense, incluindo movimentação em múltiplas áreas, detecção de som, IA básica de inimigos, sistema de combate com iluminação (lanterna), gerenciamento de estado do jogador (barra de vida), entre outros. 
 
 
 ***
@@ -14,12 +14,12 @@
 ## **2. Descrição Detalhada do Projeto**
 ### **ECOS**
 Nosso jogo será um top-down de suspense e combate, com controles básicos de movimento e captação de som.
-A história do jogo é a seguinte:  Você perdeu sua filha neste local e agora precisa achá-la, monstros estão por toda a parte, alguns aparentes e outros escondidos, em algumas partes o microfone vai ser ativado e monstros vão ser atraídos por som. Em outras partes eles são ativados só pela sua presença, quando eles te atacarem, basta revidar com uma lanterna que será a arma do jogo. Quando você encontrar sua filha, o jogo acaba.
+A história básica do jogo é a seguinte: Você perdeu sua filha neste local e agora precisa achá-la. Monstros estão por toda a parte, alguns aparentes e outros escondidos. Em algumas partes, o microfone vai ser ativado e monstros vão ser atraídos por som; em outras partes eles são ativados apenas pela sua presença, quando eles te atacarem, basta revidar com uma lanterna que será a arma do jogo. Quando você encontrar sua filha, o jogo acaba.
 
 
 ### **2.1 Funcionalidades Principais**
 **Jogabilidade:**
-Movimentação livre pelo mapa (setas).
+Movimentação livre pelo mapa, cenários exploráveis.
 Comando de voz ativa monstros ocultos em áreas escuras.
 Sistema de combate com lanterna: a luz revela e afasta monstros.
 Personagem com vida limitada.
