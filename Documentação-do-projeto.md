@@ -38,27 +38,20 @@ A história básica do jogo é a seguinte: Em _Ecos_, o jogador assume o papel d
   * Progressão linear (semelhante a fases), com possíveis pequenas bifurcações para explorações.
 
 * **Extras:**
-  * Áudio planejado (efeitos de monstros, sons ambientais e sussurros.)
+  * Áudio planejado (Música ambiental, sons de monstros e sussurros.)
   * Sistema de comando de voz com ativação específica.
 
 
 ### **2.2 Arquitetura do Código**
 ```
 ecos/
-├── main.py             
-├── jogo.py             
-├── jogador.py           
-├── monstro.py            
-├── voz.py           
-├── lanterna.py           
-├── mapa.py             
-├── interface/
-│   ├── geral.py      
-│   └── som.py      
-│
-└── utils/
-    ├── config.py        
-    └── assets.py    
+├── assets/
+├── códigos/
+│   ├── config.py
+│   ├── main.py
+│   ├── personagens.py
+│   └── telas.py
+└── README.md
 ```
 ## **3. Etapas de Entrega** ##
 **Semanas 1-4 — Criação do Cenário e Estrutura Inicial**
